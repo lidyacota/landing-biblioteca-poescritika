@@ -674,6 +674,38 @@ b,strong{font-weight:600}
 .g2 .letra-chica{color:#9a9a9a;font-size:.85rem;margin-top:10px}
 @media(max-width:700px){.garantia.g2{grid-template-columns:1fr;text-align:center;padding:34px 22px;gap:18px}.g2 .g-checks{justify-content:center}.g2 .sello-garantia{width:150px}}
 .compra-portada{margin-top:22px;max-width:60ch}.precio-portada{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:0}.precio-portada b{font-family:var(--titulo);font-weight:600;font-size:clamp(2.3rem,5vw,3.1rem);color:var(--oro);line-height:1}.precio-portada span{font-family:var(--titulo);text-transform:uppercase;letter-spacing:.14em;font-size:.95rem;color:#fff}.compra-portada .ctas-portada{margin-top:14px}.nota-acceso{margin:14px 0 0;font-size:1rem;line-height:1.5;color:#f0f0f0;max-width:56ch}.compra-portada .nota-garantia{margin-top:12px}.compra-caja{margin:30px auto 0;max-width:560px;padding:30px 28px;border:2px solid var(--oro);border-radius:18px;background:#fffaf0;text-align:center}.compra-lista{list-style:none;margin:0 0 22px;padding:0;text-align:left;display:grid;gap:10px}.compra-lista li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}.compra-lista li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--oro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b0b0b' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}.compra-precio{margin:0 0 16px;font-family:var(--titulo);font-size:1.5rem;line-height:1}.compra-precio b{font-size:3.6rem;font-weight:600;margin-right:6px}.compra-precio small{display:block;margin-top:6px;font-family:var(--cuerpo);font-size:.95rem;color:var(--suave)}.compra-caja .btn{width:100%}.compra-caja .nota-tarjeta{margin-inline:auto}.cierre-curso h2{max-width:20em;margin-inline:auto}.alterna{margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);font-size:.95rem;color:#e6e6e6;max-width:56ch}.alterna a{color:var(--oro);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(226,179,60,.5);white-space:nowrap}
+/* Carátula del video y correo de contacto (1 dic 2026) */
+.video-caratula{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#muestra .video{border:3px solid var(--oro);box-shadow:0 0 0 8px rgba(226,179,60,.18),0 0 60px rgba(226,179,60,.25)}
+#muestra .play{top:50%;width:104px;height:104px;margin:-52px 0 0 -52px;box-sizing:border-box;background:#1fa45a;border:4px solid #fff;box-shadow:0 0 0 4px var(--oro),0 8px 28px rgba(0,0,0,.6);animation:latir-verde 2s ease-out infinite}
+#muestra .play svg{width:40px;height:40px;margin:0 0 0 7px;display:block}
+@keyframes latir-verde{0%{box-shadow:0 0 0 4px var(--oro),0 0 0 4px rgba(31,164,90,.7),0 8px 28px rgba(0,0,0,.6)}70%{box-shadow:0 0 0 4px var(--oro),0 0 0 30px rgba(31,164,90,0),0 8px 28px rgba(0,0,0,.6)}100%{box-shadow:0 0 0 4px var(--oro),0 0 0 4px rgba(31,164,90,0),0 8px 28px rgba(0,0,0,.6)}}
+@media(max-width:600px){#muestra .play{width:78px;height:78px;margin:-39px 0 0 -39px}#muestra .play svg{width:30px;height:30px;margin-left:5px}}
+.correo-texto{margin-top:12px}
+.correo-texto strong{font-weight:600;color:var(--negro);-webkit-user-select:all;user-select:all}
+.noche .correo-texto strong,.oscuro .correo-texto strong{color:#fff}
+/* fin 1 dic 2026 */
+/* Botones dorados llamativos (1 dic 2026) */
+.btn-oro,.boton-portada,.boton-cta,.plan-destacado .boton-plan,.barra-movil a{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);color:#0b0b0b;border:2px solid #fbe7a6;animation:brillo-oro 2.4s ease-in-out infinite}
+.btn-oro::after,.boton-portada::after,.boton-cta::after,.plan-destacado .boton-plan::after,.barra-movil a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:none;animation:destello 3.2s ease-in-out infinite}
+.btn-oro:hover,.boton-portada:hover,.boton-cta:hover,.plan-destacado .boton-plan:hover,.barra-movil a:hover{background:linear-gradient(180deg,#fde28a 0%,#efc552 45%,#d8a92c 100%);transform:translateY(-3px) scale(1.02)}
+.btn-oro{min-width:min(100%,360px);padding:20px 38px 18px;font-weight:600;font-size:clamp(1.2rem,1rem + 1vw,1.45rem);letter-spacing:.08em}
+.btn-oro span{font-size:1rem;font-weight:700;opacity:.9;margin-top:4px}
+.boton-portada,.boton-cta{font-weight:600}
+.boton-plan{background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);border:2px solid #fbe7a6}
+.barra-movil a{font-weight:600;padding:12px 20px}
+.enc-boton{background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);color:#0b0b0b;font-weight:600;border:1px solid #fbe7a6;box-shadow:0 0 0 3px rgba(226,179,60,.25),0 0 16px rgba(226,179,60,.45)}
+.enc-boton:hover{background:linear-gradient(180deg,#fde28a 0%,#efc552 45%,#d8a92c 100%)}
+.ico{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;letter-spacing:inherit}
+.ico svg{width:1.15em;height:1.15em;flex:none}
+.enc-boton .ico{gap:7px}
+@keyframes brillo-oro{0%,100%{box-shadow:0 0 0 4px rgba(226,179,60,.25),0 0 18px 2px rgba(226,179,60,.40),0 14px 28px -12px rgba(0,0,0,.6)}50%{box-shadow:0 0 0 6px rgba(226,179,60,.40),0 0 38px 8px rgba(226,179,60,.70),0 14px 28px -12px rgba(0,0,0,.6)}}
+@keyframes destello{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@media(max-width:600px){.btn-oro{width:100%;min-width:0;padding:16px 16px 14px;font-size:1.08rem;letter-spacing:.04em}.btn-oro .ico{display:inline;text-align:center}.btn-oro .ico svg{display:inline-block;vertical-align:-.18em;margin-right:.45em}}
+@media(max-width:430px){.enc-boton .ico svg{display:none}.enc-boton{padding:9px 14px;letter-spacing:.04em;font-size:.9rem}.marca{flex:none}}
+@media(max-width:380px){.enc-boton{padding:8px 11px;font-size:.8rem;letter-spacing:.02em}.enc-entrar{padding:8px 6px;font-size:.8rem}.enc-acciones{gap:4px}}
+@media(prefers-reduced-motion:reduce){.btn-oro,.boton-portada,.boton-cta,.plan-destacado .boton-plan,.barra-movil a,.btn-oro::after,.boton-portada::after,.boton-cta::after,.plan-destacado .boton-plan::after,.barra-movil a::after{animation:none}}
+/* fin botones dorados */
 </style>
 <meta name="pixel-contenido" content="El llano en llamas" data-categoria="Curso de la Biblioteca" data-id="el-llano-en-llamas-de-juan-rulfo" data-valor="20">
 <!-- Píxel de Meta: PIXEL BIBLIOTECA POESCRITIKA -->
@@ -706,7 +738,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <div class="enc-acciones">
       <a class="enc-entrar" href="/entrar/" rel="noopener" aria-label="Entrar a mis cursos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg><span class="corto">Entrar</span><span class="largo">Entrar a mis cursos</span></a>
-      <a class="enc-boton" data-lugar="llano-encabezado" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-encabezado-individual">Comprar · 20 USD</a>
+      <a class="enc-boton" data-lugar="llano-encabezado" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-encabezado-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar · 20 USD</b></a>
     </div>
   </div>
 </header>
@@ -729,7 +761,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="subtitulo">Camina el llano de Rulfo y descubre la tierra seca donde germinó la nueva narrativa latinoamericana</p>
       <div class="compra-portada">
         <p class="precio-portada"><b>20 USD</b><span>pago único</span></p>
-        <div class="ctas ctas-portada"><a class="btn btn-oro" data-lugar="llano-portada" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-portada-individual">Comprar este curso<span>20 USD, pago único</span></a></div>
+        <div class="ctas ctas-portada"><a class="btn btn-oro" data-lugar="llano-portada" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-portada-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar este curso</b><span>20 USD, pago único</span></a></div>
         <p class="nota-acceso">Sin suscripción ni renovaciones: pagas una vez y este curso queda en tu cuenta de Hotmart, sin fecha de vencimiento, para que vuelvas a sus sesiones cuando quieras.</p>
         <p class="nota-garantia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e2b33c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>7 días de garantía de devolución completa</p>
       <span class="nota-tarjeta">Haz clic, escribe tus datos en la página segura de Hotmart y recibe tu acceso por correo. Hotmart te muestra el monto exacto en tu moneda, con los impuestos de tu país, antes de que confirmes.</span>
@@ -757,6 +789,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="reveal">Descubre la brillantez estética con la que Juan Rulfo retrata la memoria, el paisaje y la voz humana en una prosa inmortal.</p>
     <p class="reveal">Leer la obra de Juan Rulfo significa acceder a la riqueza cultural de México a través de su literatura más universal. En este curso reconocerás la fuerza vital de sus personajes frente a los grandes retos del entorno. Lograrás apreciar la belleza agreste de sus escenarios y entenderás por qué su estilo sigue fascinando a generaciones enteras.</p>
     <p class="reveal">Cada sesión es una inmersión en la estructura, la técnica y el estilo de la obra en cuestión.</p>
+  </div>
+</section>
+
+<!-- ================= MUESTRA ================= -->
+<section class="seccion oscuro centro" id="muestra">
+  <div class="contenedor">
+    <span class="antetitulo reveal">Así se ve y se escucha</span>
+    <h2 class="reveal">Mira un fragmento de este curso</h2>
+    <div class="video reveal" id="video" data-id="veu9vPT3C7Y" data-titulo="Muestra de clase del curso El llano en llamas">
+      <button class="video-boton" type="button" aria-label="Reproducir la muestra de clase del curso El llano en llamas">
+        <img class="video-caratula" src="../../img/muestra-de-clase-el-llano-en-llamas-de-juan-rulfo_poescritika.webp" alt="" width="1280" height="720" loading="lazy">
+        <span class="play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+      </button>
+    </div>
+    <p class="pie-video reveal">Un fragmento real de las grabaciones del curso "El llano en llamas".</p>
+    <div class="ctas ctas-oscuro reveal"><a class="btn btn-oro" data-lugar="llano-muestra" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-muestra-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar este curso</b><span>20 USD, pago único</span></a></div>
   </div>
 </section>
 
@@ -813,7 +861,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </ol>
     <p class="temario-pie reveal"><strong>Duración total: 7 h 30 min.</strong> Las grabaciones completas de cada sesión, tal como se impartieron en vivo, para verlas a tu ritmo y cuantas veces quieras.</p>
     <div class="centro">
-<div class="ctas reveal"><a class="btn btn-oro" data-lugar="llano-temario" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-temario-individual">Comprar este curso<span>20 USD, pago único</span></a></div>
+<div class="ctas reveal"><a class="btn btn-oro" data-lugar="llano-temario" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-temario-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar este curso</b><span>20 USD, pago único</span></a></div>
       <span class="nota-tarjeta">Pago único de 20 USD, sin renovaciones. 7 días de garantía de devolución completa.</span>
     </div>
   </div>
@@ -907,7 +955,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>7 días de garantía de devolución completa</li>
       </ul>
       <p class="compra-precio"><b>20</b>USD<small>pago único</small></p>
-      <a class="btn btn-oro" data-lugar="llano-compra" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-compra-individual">Comprar este curso<span>20 USD, pago único</span></a>
+      <a class="btn btn-oro" data-lugar="llano-compra" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-compra-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar este curso</b><span>20 USD, pago único</span></a>
       <p class="nota-tarjeta">Hotmart te muestra el monto exacto en tu moneda, con los impuestos de tu país, antes de que confirmes.</p>
     </div>
   </div>
@@ -933,7 +981,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="wa-caja reveal">
       <p>¿Tienes otra duda sobre este curso?</p>
-      <a class="wa wa-ayuda" href="https://wa.me/525536780543?text=Hola%2C%20me%20interesa%20comprar%20el%20curso%20grabado%20%C2%ABEl%20llano%20en%20llamas%C2%BB%20de%20Poescr%C3%ADtika%20y%20tengo%20una%20duda." target="_blank" rel="noopener"><span class="wa-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.8 7L4 20.5l1.5-4.9A8 8 0 1121 12z"/><path d="M10.2 9.6a1.9 1.9 0 113 1.6c-.7.4-1.2.8-1.2 1.6"/><path d="M12 15.6h.01"/></svg></span><span>Escríbenos tu pregunta<small>Te respondemos por WhatsApp</small></span></a>
+      <a class="wa wa-ayuda" href="mailto:hola@poescritika.com?subject=Duda%20sobre%20el%20curso%20%C2%ABEl%20llano%20en%20llamas%C2%BB"><span class="wa-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>Escríbenos tu pregunta<small>Te respondemos por correo</small></span></a>
+      <p class="correo-texto">O copia nuestro correo: <strong>hola@poescritika.com</strong></p>
     </div>
   </div>
 </section>
@@ -944,7 +993,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span class="antetitulo reveal">Compra individual · 20 USD</span>
     <h2 class="reveal">El llano en llamas</h2>
     <p class="salto reveal">Camina el llano de Rulfo y descubre la tierra seca donde germinó la nueva narrativa latinoamericana</p>
-    <div class="ctas ctas-oscuro reveal"><a class="btn btn-oro" data-lugar="llano-cierre" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-cierre-individual">Comprar este curso<span>20 USD, pago único</span></a></div>
+    <div class="ctas ctas-oscuro reveal"><a class="btn btn-oro" data-lugar="llano-cierre" data-plan="individual" data-valor="20" data-producto="Curso El llano en llamas (pago único)" href="https://pay.hotmart.com/B108323785R?sck=oficial-llano-cierre-individual"><b class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-7.3H6.6"/></svg>Comprar este curso</b><span>20 USD, pago único</span></a></div>
     <p class="nota-garantia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e2b33c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>7 días de garantía de devolución completa</p>
       <span class="nota-tarjeta">Pago único, sin renovaciones. Hotmart te muestra el monto exacto en tu moneda, con los impuestos de tu país, antes de que confirmes.</span>
   </div>
@@ -989,9 +1038,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="seccion noche calida avisos" id="avisos">
   <div class="estrecho">
     <span class="antetitulo reveal">¿Todavía no te decides?</span>
-    <h2 class="reveal">Entérate primero de lo nuevo en la Biblioteca Poescrítika</h2>
-    <p class="salto reveal">Únete a nuestro grupo de avisos en WhatsApp y recibe las últimas noticias y actualizaciones: los cursos nuevos en cuanto se suman y las novedades de Poescrítika. Solo publicamos nosotros.</p>
-    <a class="wa wa-grupo reveal" href="https://chat.whatsapp.com/ILNR8hkldYI2NYTxTOBp8j" target="_blank" rel="noopener"><span class="wa-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.5.2 4.3 1.8 5 4.6"/></svg></span><span>Unirme al grupo de avisos<small>Grupo de WhatsApp, solo avisos</small></span></a>
+    <h2 class="reveal">Escríbenos y te ayudamos a elegir</h2>
+    <p class="salto reveal">Si tienes dudas sobre este curso o sobre la Biblioteca Poescrítika, escríbenos y te respondemos.</p>
+    <div class="wa-caja reveal">
+      <a class="wa wa-ayuda" href="mailto:hola@poescritika.com?subject=Duda%20sobre%20el%20curso%20%C2%ABEl%20llano%20en%20llamas%C2%BB"><span class="wa-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>Escríbenos tu pregunta<small>Te respondemos por correo</small></span></a>
+      <p class="correo-texto">O copia nuestro correo: <strong>hola@poescritika.com</strong></p>
+    </div>
   </div>
 </section>
 
@@ -1230,10 +1282,8 @@ document.querySelectorAll("[data-carrusel]").forEach(function(c){
       datos.content_name = a.dataset.producto || ("Biblioteca Poescrítika" + (plan ? ", plan " + plan : ""));
       if (contenido && contenido.dataset.id) datos.content_ids = [contenido.dataset.id];
       fbq("track", "InitiateCheckout", datos);
-    } else if (h.indexOf("chat.whatsapp.com") > -1) {
-      fbq("track", "Lead", {content_name: "Grupo de avisos de WhatsApp"});
-    } else if (/wa\.me\/\d/.test(h)) {
-      fbq("track", "Contact", {content_name: "WhatsApp de ayuda"});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      fbq("track", "Contact", {content_name: "Correo de contacto"});
     }
   }, true);
 })();
@@ -1263,8 +1313,8 @@ document.querySelectorAll("[data-carrusel]").forEach(function(c){
       var sck = (h.match(/[?&]sck=([^&]+)/) || [])[1] || "";
       enviar({event: "begin_checkout", curso: pagina, plan: plan, boton: a.dataset.lugar || "", sck: decodeURIComponent(sck),
               ecommerce: {currency: "USD", value: valor, items: [{item_id: ruta, item_name: pagina, item_variant: plan, price: valor, quantity: 1}]}});
-    } else if (h.indexOf("chat.whatsapp.com") > -1 || /wa\.me\/\d/.test(h)) {
-      enviar({event: "clic_whatsapp", tipo: h.indexOf("chat.whatsapp.com") > -1 ? "grupo de avisos" : "ayuda", curso: pagina});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      enviar({event: "clic_correo", curso: pagina});
     }
   }, true);
 })();

@@ -77,10 +77,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       datos.content_name = a.dataset.producto || ("Biblioteca Poescrítika" + (plan ? ", plan " + plan : ""));
       if (contenido && contenido.dataset.id) datos.content_ids = [contenido.dataset.id];
       fbq("track", "InitiateCheckout", datos);
-    } else if (h.indexOf("chat.whatsapp.com") > -1) {
-      fbq("track", "Lead", {content_name: "Grupo de avisos de WhatsApp"});
-    } else if (/wa\.me\/\d/.test(h)) {
-      fbq("track", "Contact", {content_name: "WhatsApp de ayuda"});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      fbq("track", "Contact", {content_name: "Correo de contacto"});
     }
   }, true);
 })();
@@ -110,8 +108,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       var sck = (h.match(/[?&]sck=([^&]+)/) || [])[1] || "";
       enviar({event: "begin_checkout", curso: pagina, plan: plan, boton: a.dataset.lugar || "", sck: decodeURIComponent(sck),
               ecommerce: {currency: "USD", value: valor, items: [{item_id: ruta, item_name: pagina, item_variant: plan, price: valor, quantity: 1}]}});
-    } else if (h.indexOf("chat.whatsapp.com") > -1 || /wa\.me\/\d/.test(h)) {
-      enviar({event: "clic_whatsapp", tipo: h.indexOf("chat.whatsapp.com") > -1 ? "grupo de avisos" : "ayuda", curso: pagina});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      enviar({event: "clic_correo", curso: pagina});
     }
   }, true);
 })();

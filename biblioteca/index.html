@@ -821,6 +821,42 @@ ul{margin:0;padding:0;list-style:none}
   .tarjeta-aviso h2{font-size:1.6rem}
 }
 
+/* Correo de contacto (1 dic 2026) */
+.contacto-correo{max-width:760px;margin-inline:auto;text-align:center;border:1px solid var(--linea);border-radius:8px;padding:30px 32px;background:var(--fondo-gris)}
+.contacto-correo h2{font-size:1.9rem;margin:8px 0 10px}
+.contacto-correo p{color:var(--suave)}
+.boton-correo{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:9px 24px 9px 9px;border-radius:999px;background:var(--negro);color:#fff;text-decoration:none;font-weight:700;text-align:left;line-height:1.25;transition:background .25s}
+.boton-correo:hover{background:#2a2a2a}
+.boton-correo small{display:block;font-weight:400;font-size:.82rem;opacity:.85}
+.boton-correo .icono{flex:none;width:42px;height:42px;border-radius:50%;background:var(--oro);color:var(--negro);display:grid;place-items:center}
+.contacto-correo .correo-texto{margin-top:12px}
+.contacto-correo .correo-texto strong{color:var(--texto);font-weight:600;-webkit-user-select:all;user-select:all}
+@media(max-width:700px){.contacto-correo{padding:24px 20px}.contacto-correo h2{font-size:1.6rem}}
+/* Botones dorados llamativos (1 dic 2026) */
+.btn-oro,.boton-portada,.boton-cta,.plan-destacado .boton-plan,.barra-movil a{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);color:#0b0b0b;border:2px solid #fbe7a6;animation:brillo-oro 2.4s ease-in-out infinite}
+.btn-oro::after,.boton-portada::after,.boton-cta::after,.plan-destacado .boton-plan::after,.barra-movil a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:none;animation:destello 3.2s ease-in-out infinite}
+.btn-oro:hover,.boton-portada:hover,.boton-cta:hover,.plan-destacado .boton-plan:hover,.barra-movil a:hover{background:linear-gradient(180deg,#fde28a 0%,#efc552 45%,#d8a92c 100%);transform:translateY(-3px) scale(1.02)}
+.btn-oro{min-width:min(100%,360px);padding:20px 38px 18px;font-weight:600;font-size:clamp(1.2rem,1rem + 1vw,1.45rem);letter-spacing:.08em}
+.btn-oro span{font-size:1rem;font-weight:700;opacity:.9;margin-top:4px}
+.boton-portada,.boton-cta{font-weight:600}
+.boton-plan{background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);border:2px solid #fbe7a6}
+.barra-movil a{font-weight:600;padding:12px 20px}
+.enc-boton{background:linear-gradient(180deg,#f6d877 0%,#e8bb45 45%,#d19f22 100%);color:#0b0b0b;font-weight:600;border:1px solid #fbe7a6;box-shadow:0 0 0 3px rgba(226,179,60,.25),0 0 16px rgba(226,179,60,.45)}
+.enc-boton:hover{background:linear-gradient(180deg,#fde28a 0%,#efc552 45%,#d8a92c 100%)}
+.ico{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;letter-spacing:inherit}
+.ico svg{width:1.15em;height:1.15em;flex:none}
+.enc-boton .ico{gap:7px}
+@keyframes brillo-oro{0%,100%{box-shadow:0 0 0 4px rgba(226,179,60,.25),0 0 18px 2px rgba(226,179,60,.40),0 14px 28px -12px rgba(0,0,0,.6)}50%{box-shadow:0 0 0 6px rgba(226,179,60,.40),0 0 38px 8px rgba(226,179,60,.70),0 14px 28px -12px rgba(0,0,0,.6)}}
+@keyframes destello{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@media(max-width:600px){.btn-oro{width:100%;min-width:0;padding:16px 16px 14px;font-size:1.08rem;letter-spacing:.04em}.btn-oro .ico{display:inline;text-align:center}.btn-oro .ico svg{display:inline-block;vertical-align:-.18em;margin-right:.45em}}
+@media(max-width:430px){.enc-boton .ico svg{display:none}.enc-boton{padding:9px 14px;letter-spacing:.04em;font-size:.9rem}.marca{flex:none}}
+@media(max-width:380px){.enc-boton{padding:8px 11px;font-size:.8rem;letter-spacing:.02em}.enc-entrar{padding:8px 6px;font-size:.8rem}.enc-acciones{gap:4px}}
+@media(prefers-reduced-motion:reduce){.btn-oro,.boton-portada,.boton-cta,.plan-destacado .boton-plan,.barra-movil a,.btn-oro::after,.boton-portada::after,.boton-cta::after,.plan-destacado .boton-plan::after,.barra-movil a::after{animation:none}}
+/* fin botones dorados */
+/* Planes en tableta (1 dic 2026) */
+@media(min-width:761px){.planes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1100px){.planes{gap:16px}.plan{padding:34px 18px 22px}.plan h3{font-size:1.25rem}.precio{flex-wrap:wrap;gap:2px 8px}.precio b{font-size:3.2rem}.precio .usd{font-size:1.7rem;margin-right:6px}.boton-plan{font-size:1rem;padding:12px 10px;text-align:center}.insignia{top:0;transform:translate(-50%,-50%);white-space:normal;width:max-content;max-width:calc(100% - 20px);text-align:center;font-size:.72rem;line-height:1.25}}
+/* fin planes en tableta */
 </style>
 <!-- Píxel de Meta: PIXEL BIBLIOTECA POESCRITIKA -->
 <script>
@@ -1182,18 +1218,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </section>
-<section class="bloque bloque-contacto" id="avisos">
-  <div class="caja avisos-rejilla">
-    <div class="tarjeta-aviso">
+<section class="bloque bloque-contacto" id="contacto">
+  <div class="caja">
+    <div class="contacto-correo">
       <span class="ante ante-oro">¿Todavía no te decides?</span>
-      <h2>Entérate primero de lo nuevo en la Biblioteca Poescrítika</h2>
-      <p>Únete a nuestro grupo de avisos en WhatsApp y recibe las últimas noticias y actualizaciones: los cursos nuevos en cuanto se suman y las novedades de Poescrítika. Solo publicamos nosotros.</p>
-      <a class="boton-wa" href="https://chat.whatsapp.com/ILNR8hkldYI2NYTxTOBp8j" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.5.2 4.3 1.8 5 4.6"/></svg><span>Unirme al grupo de avisos<small>Grupo de WhatsApp, solo avisos</small></span></a>
-    </div>
-    <div class="tarjeta-aviso" id="contacto">
-      <span class="ante ante-oro">¿Tienes dudas antes de suscribirte?</span>
-      <h2>Contáctanos</h2>
-      <p class="contacto-enlaces contacto-iconos"><a href="https://wa.me/525536780543?text=Hola%2C%20me%20interesa%20la%20BIBLIOTECA%20POESCRITIKA" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp: +52 55 3678 0543</a><a href="mailto:hola@poescritika.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hola@poescritika.com</a></p>
+      <h2>Escríbenos y te ayudamos a elegir</h2>
+      <p>Si tienes dudas sobre nuestros cursos o sobre la Biblioteca Poescrítika, escríbenos y te respondemos.</p>
+      <a class="boton-correo" href="mailto:hola@poescritika.com?subject=Duda%20sobre%20la%20Biblioteca%20Poescr%C3%ADtika"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>Escríbenos tu pregunta<small>Te respondemos por correo</small></span></a>
+      <p class="correo-texto">O copia nuestro correo: <strong>hola@poescritika.com</strong></p>
     </div>
   </div>
 </section>
@@ -1383,10 +1415,8 @@ document.querySelectorAll("[data-carrusel]").forEach(function(c){
       datos.content_name = a.dataset.producto || ("Biblioteca Poescrítika" + (plan ? ", plan " + plan : ""));
       if (contenido && contenido.dataset.id) datos.content_ids = [contenido.dataset.id];
       fbq("track", "InitiateCheckout", datos);
-    } else if (h.indexOf("chat.whatsapp.com") > -1) {
-      fbq("track", "Lead", {content_name: "Grupo de avisos de WhatsApp"});
-    } else if (/wa\.me\/\d/.test(h)) {
-      fbq("track", "Contact", {content_name: "WhatsApp de ayuda"});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      fbq("track", "Contact", {content_name: "Correo de contacto"});
     }
   }, true);
 })();
@@ -1416,8 +1446,8 @@ document.querySelectorAll("[data-carrusel]").forEach(function(c){
       var sck = (h.match(/[?&]sck=([^&]+)/) || [])[1] || "";
       enviar({event: "begin_checkout", curso: pagina, plan: plan, boton: a.dataset.lugar || "", sck: decodeURIComponent(sck),
               ecommerce: {currency: "USD", value: valor, items: [{item_id: ruta, item_name: pagina, item_variant: plan, price: valor, quantity: 1}]}});
-    } else if (h.indexOf("chat.whatsapp.com") > -1 || /wa\.me\/\d/.test(h)) {
-      enviar({event: "clic_whatsapp", tipo: h.indexOf("chat.whatsapp.com") > -1 ? "grupo de avisos" : "ayuda", curso: pagina});
+    } else if (h.indexOf("mailto:hola@poescritika.com") === 0) {
+      enviar({event: "clic_correo", curso: pagina});
     }
   }, true);
 })();

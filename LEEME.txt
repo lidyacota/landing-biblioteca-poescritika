@@ -43,14 +43,13 @@ Está en todas las páginas y solo se activa en www.poescritika.com
   PageView ......... cada visita a cualquier página
   ViewContent ...... visita a la página de un curso (en los 31 disponibles, con content_ids = slug)
   InitiateCheckout . clic en cualquier botón de pago de Hotmart (con plan y precio)
-  Lead ............. clic en el grupo de avisos de WhatsApp
-  Contact .......... clic en el WhatsApp de ayuda
+  Contact .......... clic en el correo de contacto (hola@poescritika.com)
 Las compras las sigue reportando Hotmart con el mismo píxel.
 
 GOOGLE TAG MANAGER (GTM-WKJ2QZ3F) Y GOOGLE ANALYTICS
 Está en todas las páginas y solo se activa en www.poescritika.com.
 Manda view_item (curso visitado), begin_checkout (clic de pago, con curso, plan,
-botón y sck) y clic_whatsapp. Cómo configurarlo: _guias/GOOGLE-ANALYTICS.txt
+botón y sck) y clic_correo. Cómo configurarlo: _guias/GOOGLE-ANALYTICS.txt
 
 ENLACES PARA REDES Y ANUNCIOS (la página pasa el origen a Hotmart sola)
   https://www.poescritika.com/?utm_source=instagram
